@@ -7,12 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Changed
+- Replace association relationships with target relationships
+
 ## 2025-06-20
-  - pas EAP aan zodanig dat niet-gewenste eigenschap generatie gestopt wordt.
+- pas EAP aan zodanig dat niet-gewenste eigenschap generatie gestopt wordt.
 
 ## 2025-03-16
-  - init toolchain 4
-  - fix ranges
+- init toolchain 4
+- fix ranges
 
 ## 2019-10-22
-  - initiele upload
+- initiele upload
