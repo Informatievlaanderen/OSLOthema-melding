@@ -22,6 +22,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Empty `definition-en` values
 - Empty `definition-nl` values
 
+### Added
+- Add Meldingstype to diagram
+
 ## 2025-06-20
 - pas EAP aan zodanig dat niet-gewenste eigenschap generatie gestopt wordt.
 
