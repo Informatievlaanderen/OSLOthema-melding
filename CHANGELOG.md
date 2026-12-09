@@ -8,22 +8,30 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Unreleased
 
 ### Changed
-- Replace association relationships with target relationships
-- Apply PascalCase and CamelCase
-- Use values of label-nl for missing values in ap-label-nl
-- Replace http://schema.org with https://schema.org
-- Replace abbreviations
-- Capitalise sentences
+- VOC: Replace association relationships with target relationships
+- VOC: Apply PascalCase and CamelCase
+- VOC: Use values of label-nl for missing values in ap-label-nl
+- VOC: Replace http://schema.org with https://schema.org
+- VOC: Replace abbreviations
+- VOC: Capitalise sentences
+- Generieke Terugmeldfaciliteit AP: Apply PascalCase and CamelCase
+- Generieke Terugmeldfaciliteit AP: Use values of label-nl for missing values in ap-label-nl
+- Generieke Terugmeldfaciliteit AP: Replace abbreviations
 
 ### Removed
-- Empty `ap-usageNote-nl` values
-- Empty `usageNote-nl` values
-- Empty `ap-definition-nl` values
-- Empty `definition-en` values
-- Empty `definition-nl` values
+- VOC: Empty `ap-usageNote-nl` values
+- VOC: Empty `usageNote-nl` values
+- VOC: Empty `ap-definition-nl` values
+- VOC: Empty `definition-en` values
+- VOC: Empty `definition-nl` values
+- Generieke Terugmeldfaciliteit AP: Empty `ap-usageNote-nl` values
+- Generieke Terugmeldfaciliteit AP: Empty `usageNote-nl` values
+- Generieke Terugmeldfaciliteit AP: Empty `ap-definition-nl` values
+- Generieke Terugmeldfaciliteit AP: Empty `definition-nl` values
 
 ### Added
-- Add Meldingstype to diagram
+- VOC: Add Meldingstype to diagram
+- Generieke Terugmeldfaciliteit AP: Add Meldingstype to diagram
 
 ## 2025-06-20
 - pas EAP aan zodanig dat niet-gewenste eigenschap generatie gestopt wordt.
