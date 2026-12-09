@@ -9,6 +9,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - Replace association relationships with target relationships
+- Apply PascalCase and CamelCase
+- Use values of label-nl for missing values in ap-label-nl
+- Replace http://schema.org with https://schema.org
+- Replace abbreviations
+- Capitalise sentences
+
+### Removed
+- Empty `ap-usageNote-nl` values
+- Empty `usageNote-nl` values
+- Empty `ap-definition-nl` values
+- Empty `definition-en` values
+- Empty `definition-nl` values
 
 ## 2025-06-20
 - pas EAP aan zodanig dat niet-gewenste eigenschap generatie gestopt wordt.
