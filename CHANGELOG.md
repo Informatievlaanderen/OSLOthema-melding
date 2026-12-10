@@ -38,6 +38,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - VOC: Add Meldingstype to diagram
 - Generieke Terugmeldfaciliteit AP: Add Meldingstype to diagram
+- Issue Tracking voor Burgers en Organisaties AP: Add Meldingstype to diagram
 
 ## 2025-06-20
 - pas EAP aan zodanig dat niet-gewenste eigenschap generatie gestopt wordt.
