@@ -17,6 +17,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Generieke Terugmeldfaciliteit AP: Apply PascalCase and CamelCase
 - Generieke Terugmeldfaciliteit AP: Use values of label-nl for missing values in ap-label-nl
 - Generieke Terugmeldfaciliteit AP: Replace abbreviations
+- Issue Tracking voor Burgers en Organisaties AP: Apply PascalCase and CamelCase
+- Issue Tracking voor Burgers en Organisaties AP: Use values of label-nl for missing values in ap-label-nl
+- Issue Tracking voor Burgers en Organisaties AP: Replace abbreviations
 
 ### Removed
 - VOC: Empty `ap-usageNote-nl` values
@@ -28,6 +31,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Generieke Terugmeldfaciliteit AP: Empty `usageNote-nl` values
 - Generieke Terugmeldfaciliteit AP: Empty `ap-definition-nl` values
 - Generieke Terugmeldfaciliteit AP: Empty `definition-nl` values
+- Issue Tracking voor Burgers en Organisaties AP: Empty `ap-usageNote-nl` values
+- Issue Tracking voor Burgers en Organisaties AP: Empty `usageNote-nl` values
+- Issue Tracking voor Burgers en Organisaties AP: Empty `definition-nl` values
 
 ### Added
 - VOC: Add Meldingstype to diagram
